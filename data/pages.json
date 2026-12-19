@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T11:30:00+08:00",
+  "pages": [
+    {
+      "title": "维基百科",
+      "slug": "Wikipedia",
+      "file": "Wikipedia.md",
+      "summary": "维基百科是一部自由内容、多语言、协作编辑的在线百科全书，由非营利组织维基媒体基金会运营。",
+      "categories": ["维基媒体", "互联网"],
+      "featured": true,
+      "createdAt": "2026-12-12T09:00:00+08:00",
+      "updatedAt": "2026-12-19T10:20:00+08:00",
+      "infobox": {
+        "title": "维基百科",
+        "subtitle": "自由的百科全书",
+        "image": "globe.svg",
+        "caption": "维基百科主题插图",
+        "rows": [
+          ["类型", "在线百科全书"],
+          ["创建者", "吉米·威尔士（Jimmy Wales）<br>拉里·桑格（Larry Sanger）"],
+          ["上线时间", "2001年1月15日"],
+          ["语言", "300 余种"],
+          ["运营方", "维基媒体基金会"],
+          ["内容协议", "CC BY-SA 4.0"],
+          ["软件基础", "[[MediaWiki]]"],
+          ["网址", "[zh.wikipedia.org](https://zh.wikipedia.org)"]
+        ]
+      }
+    },
+    {
+      "title": "MediaWiki",
+      "slug": "MediaWiki",
+      "file": "MediaWiki.md",
+      "summary": "MediaWiki 是一套用 PHP 编写的开源维基软件，以版本历史、讨论页、分类与扩展生态著称。",
+      "categories": ["维基媒体", "软件"],
+      "createdAt": "2026-12-12T10:30:00+08:00",
+      "updatedAt": "2026-12-19T10:45:00+08:00",
+      "infobox": {
+        "title": "MediaWiki",
+        "subtitle": "开源维基软件",
+        "image": "mediawiki.svg",
+        "caption": "MediaWiki 主题插图",
+        "rows": [
+          ["原作者", "Magnus Manske<br>Lee Daniel Crocker"],
+          ["开发者", "维基媒体基金会及社区"],
+          ["首次发布", "2002年1月25日"],
+          ["编程语言", "PHP"],
+          ["许可协议", "GPL-2.0-or-later"],
+          ["官方网站", "[mediawiki.org](https://www.mediawiki.org/)"],
+          ["本站关系", "界面与结构的灵感来源"]
+        ]
+      }
+    },
+    {
+      "title": "GitHub",
+      "slug": "GitHub",
+      "file": "GitHub.md",
+      "summary": "GitHub 是基于 Git 的代码托管与协作平台，也是 TraeWiki 内容数据的实际存储位置。",
+      "categories": ["互联网", "软件", "开发者工具"],
+      "createdAt": "2026-12-13T09:15:00+08:00",
+      "updatedAt": "2026-12-19T11:05:00+08:00",
+      "infobox": {
+        "title": "GitHub",
+        "subtitle": "面向开发者的协作平台",
+        "image": "github.svg",
+        "caption": "GitHub 主题插图",
+        "rows": [
+          ["类型", "代码托管平台"],
+          ["成立时间", "2008年"],
+          ["总部", "美国加利福尼亚州旧金山"],
+          ["母公司", "微软（Microsoft）"],
+          ["核心工具", "Git 版本控制系统"],
+          ["主要功能", "仓库、拉取请求、议题、Actions"],
+          ["官方网站", "[github.com](https://github.com/)"],
+          ["本站用途", "存储全部维基条目与索引"]
+        ]
+      }
+    },
+    {
+      "title": "Trae",
+      "slug": "Trae",
+      "file": "Trae.md",
+      "summary": "Trae 是字节跳动推出的 AI 原生集成开发环境，提供对话式编程、项目构建、插件技能与部署能力。",
+      "categories": ["软件", "开发者工具"],
+      "createdAt": "2026-12-14T14:00:00+08:00",
+      "updatedAt": "2026-12-19T11:10:00+08:00",
+      "infobox": {
+        "title": "Trae",
+        "subtitle": "AI 原生集成开发环境",
+        "image": "trae.svg",
+        "caption": "Trae 主题插图",
+        "rows": [
+          ["类型", "AI 原生 IDE"],
+          ["开发者", "字节跳动"],
+          ["支持平台", "Windows、macOS、Linux"],
+          ["核心模式", "对话式编程、Builder、SOLO"],
+          ["扩展能力", "插件、技能（Skills）、MCP"],
+          ["部署能力", "支持将 Web 应用托管上线"],
+          ["相关条目", "[[GitHub]]、[[静态网站]]"]
+        ]
+      }
+    },
+    {
+      "title": "Markdown",
+      "slug": "Markdown",
+      "file": "Markdown.md",
+      "summary": "Markdown 是一种轻量级标记语言，用纯文本书写结构化文档，是 TraeWiki 条目的存储格式。",
+      "categories": ["软件", "开发者工具"],
+      "createdAt": "2026-12-15T10:00:00+08:00",
+      "updatedAt": "2026-12-19T11:15:00+08:00",
+      "infobox": {
+        "title": "Markdown",
+        "subtitle": "轻量级标记语言",
+        "image": "markdown.svg",
+        "caption": "Markdown 主题插图",
+        "rows": [
+          ["类型", "轻量级标记语言"],
+          ["创建者", "约翰·格鲁伯（John Gruber）"],
+          ["首次发布", "2004年"],
+          ["文件扩展名", ".md、.markdown"],
+          ["常见标准", "CommonMark、GitHub Flavored Markdown"],
+          ["官方网站", "[daringfireball.net](https://daringfireball.net/projects/markdown/)"],
+          ["本站用途", "条目正文的书写格式"]
+        ]
+      }
+    },
+    {
+      "title": "静态网站",
+      "slug": "Static_Website",
+      "file": "Static_Website.md",
+      "summary": "静态网站由预先构建好的 HTML、CSS 与 JavaScript 文件组成，无需在每次请求时动态生成页面。",
+      "categories": ["互联网", "软件"],
+      "createdAt": "2026-12-16T09:30:00+08:00",
+      "updatedAt": "2026-12-19T11:20:00+08:00",
+      "infobox": {
+        "title": "静态网站",
+        "subtitle": "预先构建的 Web 站点",
+        "image": "static-site.svg",
+        "caption": "静态网站主题插图",
+        "rows": [
+          ["组成", "HTML、CSS、JavaScript、媒体资源"],
+          ["构建方式", "构建工具预先生成页面"],
+          ["部署方式", "对象存储、CDN、静态托管平台"],
+          ["典型工具", "Vite、Hugo、Eleventy"],
+          ["优点", "快速、安全、易于扩展"],
+          ["局限", "动态交互依赖客户端或外部服务"],
+          ["相关条目", "[[Trae]]、[[GitHub]]"]
+        ]
+      }
+    },
+    {
+      "title": "Wiki语法",
+      "slug": "Wiki_Syntax",
+      "file": "Wiki_Syntax.md",
+      "summary": "介绍 TraeWiki 的编辑语法，包括 Markdown 基础、[[内部链接]]、参考资料、表格与分类。",
+      "categories": ["帮助"],
+      "createdAt": "2026-12-16T15:00:00+08:00",
+      "updatedAt": "2026-12-19T11:22:00+08:00"
+    },
+    {
+      "title": "帮助:编辑指南",
+      "slug": "Editing_Guide",
+      "file": "Editing_Guide.md",
+      "summary": "说明如何在 TraeWiki 中登录、编辑条目、创建新页面以及查看修订历史。",
+      "categories": ["帮助"],
+      "createdAt": "2026-12-16T16:00:00+08:00",
+      "updatedAt": "2026-12-19T11:24:00+08:00"
+    },
+    {
+      "title": "讨论:维基百科",
+      "slug": "Talk_Wikipedia",
+      "file": "Talk_Wikipedia.md",
+      "namespace": "talk",
+      "subjectSlug": "Wikipedia",
+      "summary": "关于条目“维基百科”的讨论与改进建议。",
+      "categories": [],
+      "createdAt": "2026-12-18T16:20:00+08:00",
+      "updatedAt": "2026-12-19T09:05:00+08:00"
+    }
+  ]
+}

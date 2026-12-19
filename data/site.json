@@ -1,0 +1,17 @@
+{
+  "name": "TraeWiki",
+  "tagline": "自由的维基百科风格知识库",
+  "description": "欢迎来到 TraeWiki！这是一个采用 MediaWiki 经典外观、由 GitHub 仓库实时驱动的维基百科风格知识站点。所有条目都以 Markdown 保存在 GitHub 仓库中，可自由阅读；登录 GitHub 令牌后即可在站内直接编辑。",
+  "license": "知识共享 署名-相同方式共享 4.0 协议",
+  "licenseShort": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans",
+  "featured": "Wikipedia",
+  "didYouKnow": [
+    "维基百科的名称取自夏威夷语单词 “wiki” 与 “encyclopedia” 的结合，前者意为“快速”。",
+    "MediaWiki 最初是为维基百科编写的软件，如今也被众多机构与组织用于搭建知识库。",
+    "Markdown 由约翰·格鲁伯于 2004 年发布，目标是让纯文本文件也易于阅读和撰写。",
+    "Git 的每一次提交都会生成唯一的 SHA 标识，使版本历史可以被精确追溯。",
+    "静态网站在构建后只包含 HTML、CSS 与 JavaScript 等文件，可以直接分发到 CDN。"
+  ],
+  "footerNote": "内容存储于 GitHub 仓库，前端由 Trae 托管。"
+}
