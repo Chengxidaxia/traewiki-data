@@ -1,6 +1,6 @@
-# TraeWiki 数据仓库
+# cxdxWiki 数据仓库
 
-本仓库是 **TraeWiki** 的内容数据源。前端站点由 Trae 托管，运行时会从本仓库读取页面索引与 Markdown 条目；在站点内登录 GitHub 令牌后提交的编辑，也会通过 GitHub API 直接写入这里。
+本仓库是 **cxdxWiki** 的内容数据源。前端站点由 Trae 托管，运行时会从本仓库读取页面索引与 Markdown 条目；在站点内登录 GitHub 令牌后提交的编辑，也会通过 GitHub API 直接写入这里。
 
 ## 目录结构
 
@@ -16,7 +16,7 @@ data/
 
 ## 编辑方式
 
-- **在站点内编辑**：打开 TraeWiki，点击“编辑”，使用具有本仓库 Contents 读写权限的 GitHub 令牌登录后保存。每次保存都会以一次提交写入条目文件与 `pages.json`。
+- **在站点内编辑**：打开 cxdxWiki，点击“编辑”，使用具有本仓库 Contents 读写权限的 GitHub 令牌登录后保存。每次保存都会以一次提交写入条目文件与 `pages.json`。
 - **直接修改仓库**：编辑 `data/pages/*.md` 或 `data/pages.json` 并提交到 `main` 分支，站点刷新后即可看到变化。
 
 ## 添加新条目

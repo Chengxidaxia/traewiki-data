@@ -1,4 +1,4 @@
-本页介绍 **TraeWiki** 所使用的编辑语法。TraeWiki 的条目以 [[Markdown]] 为基础，并扩展了 MediaWiki 风格的内部链接语法 `[[条目名称]]`，让编写体验接近传统维基站点。
+本页介绍 **cxdxWiki** 所使用的编辑语法。cxdxWiki 的条目以 [[Markdown]] 为基础，并扩展了 MediaWiki 风格的内部链接语法 `[[条目名称]]`，让编写体验接近传统维基站点。
 
 ## 标题
 

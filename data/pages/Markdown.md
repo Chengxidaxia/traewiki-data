@@ -1,6 +1,6 @@
 **Markdown** 是一种轻量级标记语言，由约翰·格鲁伯（John Gruber）于 2004 年创建，旨在让人们使用纯文本格式书写结构化文档，同时保持源文件的可读性，并可方便地转换为 HTML。<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
 
-在 TraeWiki 中，每一个条目都以 Markdown 文件的形式保存在 [[GitHub]] 仓库的 `data/pages/` 目录下。站点在浏览器中解析 Markdown，并额外支持 MediaWiki 风格的 `[[内部链接]]` 语法。
+在 cxdxWiki 中，每一个条目都以 Markdown 文件的形式保存在 [[GitHub]] 仓库的 `data/pages/` 目录下。站点在浏览器中解析 Markdown，并额外支持 MediaWiki 风格的 `[[内部链接]]` 语法。
 
 ## 历史
 
@@ -26,7 +26,7 @@
 
 ## 扩展语法
 
-TraeWiki 使用的解析器还支持以下常用扩展：
+cxdxWiki 使用的解析器还支持以下常用扩展：
 
 1. **表格**：使用竖线与连字符绘制，如上方的基础语法表。
 2. **围栏代码块**：使用三个反引号并标注语言名称。
@@ -36,7 +36,7 @@ TraeWiki 使用的解析器还支持以下常用扩展：
 
 ## 在本站中的应用
 
-TraeWiki 的内容管线可以概括为三个步骤：
+cxdxWiki 的内容管线可以概括为三个步骤：
 
 1. 从 GitHub 读取 Markdown 源文件；
 2. 由 markdown-it 解析并渲染为 HTML，其中 `[[条目名称]]` 会被转换为站内链接或红色链接；

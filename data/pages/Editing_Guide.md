@@ -1,4 +1,4 @@
-本页说明如何在 **TraeWiki** 中阅读、创建与修改条目。TraeWiki 的内容数据全部保存在 [[GitHub]] 仓库 `Chengxidaxia/traewiki-data` 中，因此每一笔编辑都会成为一条可追溯的 Git 提交记录。
+本页说明如何在 **cxdxWiki** 中阅读、创建与修改条目。cxdxWiki 的内容数据全部保存在 [[GitHub]] 仓库 `Chengxidaxia/traewiki-data` 中，因此每一笔编辑都会成为一条可追溯的 Git 提交记录。
 
 ## 阅读与导航
 
@@ -14,11 +14,11 @@
 由于本站是纯静态站点，没有自建账号系统，编辑权限由 GitHub 提供。保存修改前需要提供一枚具有写入权限的 GitHub 个人访问令牌：
 
 1. 打开 GitHub 的[细粒度令牌创建页面](https://github.com/settings/personal-access-tokens/new)。
-2. 在 **Token name** 中填写便于识别的名称，例如 `TraeWiki Editor`。
+2. 在 **Token name** 中填写便于识别的名称，例如 `cxdxWiki Editor`。
 3. 在 **Repository access** 中选择 **Only select repositories**，并勾选 `traewiki-data`。
 4. 在 **Permissions** → **Repository permissions** 中，将 **Contents** 设置为 **Read and write**。
 5. 点击生成令牌并复制。
-6. 回到 TraeWiki，点击右上角的“登录”或直接进入编辑页面，粘贴令牌并点击“验证并登录”。
+6. 回到 cxdxWiki，点击右上角的“登录”或直接进入编辑页面，粘贴令牌并点击“验证并登录”。
 
 > **安全提示**：令牌只保存在当前浏览器的本地存储（localStorage）中，并只会直接发送到 `api.github.com`。请勿在公共设备上保存令牌；如果怀疑令牌泄露，请立即在 GitHub 设置中撤销并重新生成。
 

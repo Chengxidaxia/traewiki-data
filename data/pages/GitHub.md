@@ -1,6 +1,6 @@
 **GitHub** 是一个使用 Git 进行版本控制的软件源代码托管与协作平台，由汤姆·普雷斯顿-维尔纳（Tom Preston-Werner）、克里斯·万斯特拉斯（Chris Wanstrath）等人于 2008 年创立，2018 年被微软收购。<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> 开发者可以在 GitHub 上托管代码仓库、提交修改、审查拉取请求、管理议题，并通过 Actions 运行自动化流程。
 
-TraeWiki 的全部内容数据都保存在 GitHub 仓库 `Chengxidaxia/traewiki-data` 中：页面索引 `data/pages.json` 与各个 Markdown 条目文件共同构成维基站点的数据层，前端的每一次编辑也会以提交的形式写入该仓库。<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup>
+cxdxWiki 的全部内容数据都保存在 GitHub 仓库 `Chengxidaxia/traewiki-data` 中：页面索引 `data/pages.json` 与各个 Markdown 条目文件共同构成维基站点的数据层，前端的每一次编辑也会以提交的形式写入该仓库。<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup>
 
 ## 历史
 
@@ -30,11 +30,11 @@ Git 将项目历史组织为一棵由若干对象组成的有向无环图：
 - **commit**：一次提交，包含根 tree、父提交、作者与提交说明。
 - **ref**：分支或标签，指向某个提交对象。
 
-这种结构使得任何一次修订都可以被精确还原。TraeWiki 的“查看历史”功能正是通过读取条目文件的提交记录实现的，而旧版本页面对应的是某个历史提交中的文件内容。
+这种结构使得任何一次修订都可以被精确还原。cxdxWiki 的“查看历史”功能正是通过读取条目文件的提交记录实现的，而旧版本页面对应的是某个历史提交中的文件内容。
 
 ## 作为知识库的数据后端
 
-在 TraeWiki 中，GitHub 扮演“内容数据库”的角色，流程如下：
+在 cxdxWiki 中，GitHub 扮演“内容数据库”的角色，流程如下：
 
 1. **读取索引**：页面加载时从 `raw.githubusercontent.com` 获取 `data/site.json` 与 `data/pages.json`。
 2. **按需读取条目**：打开条目时再获取对应的 `data/pages/<slug>.md` 文件。
@@ -44,7 +44,7 @@ Git 将项目历史组织为一棵由若干对象组成的有向无环图：
 
 ## 访问令牌与安全
 
-为了让静态站点能够代表用户写入仓库，TraeWiki 使用**细粒度个人访问令牌**（Fine-grained personal access token）：
+为了让静态站点能够代表用户写入仓库，cxdxWiki 使用**细粒度个人访问令牌**（Fine-grained personal access token）：
 
 - 建议仅授权 `traewiki-data` 这一个仓库；
 - 权限只需要 **Contents: Read and write**；
