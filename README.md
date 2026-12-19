@@ -1,6 +1,6 @@
-# cxdxWiki 数据仓库
+# PrtCWiki 数据仓库
 
-本仓库是 **cxdxWiki** 的内容数据源。前端站点由 Trae 托管，运行时会从本仓库读取页面索引与 Markdown 条目；在站点内登录 GitHub 令牌后提交的编辑，也会通过 GitHub API 直接写入这里。
+本仓库是 **PrtCWiki** 的内容数据源。站点由 Trae 托管，采用「静态前端 + Node.js 后端」的一体化架构：后端通过 GitHub REST API 读取本仓库的页面索引与 Markdown 条目并返回给前端；用户使用 GitHub OAuth 登录后，在站点内提交的编辑也会由后端代为写入这里。
 
 ## 目录结构
 
@@ -16,8 +16,8 @@ data/
 
 ## 编辑方式
 
-- **在站点内编辑**：打开 cxdxWiki，点击“编辑”，使用具有本仓库 Contents 读写权限的 GitHub 令牌登录后保存。每次保存都会以一次提交写入条目文件与 `pages.json`。
-- **直接修改仓库**：编辑 `data/pages/*.md` 或 `data/pages.json` 并提交到 `main` 分支，站点刷新后即可看到变化。
+- **在站点内编辑**：打开 PrtCWiki，点击“使用 GitHub 登录”完成 OAuth 授权，然后点击“编辑”并保存。后端会以登录用户的 GitHub 身份在一次提交中写入条目文件与 `pages.json`。GitHub 访问令牌只保存在后端环境变量中，不会暴露给浏览器。
+- **直接修改仓库**：编辑 `data/pages/*.md` 或 `data/pages.json` 并提交到 `main` 分支，站点刷新后即可看到变化（后端有短时缓存，最多约一分钟内生效）。
 
 ## 添加新条目
 
