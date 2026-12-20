@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:53:23.803Z",
+  "updatedAt": "2026-12-20T13:47:17.394Z",
   "pages": [
     {
       "title": "维基百科",
@@ -332,6 +332,42 @@
       "categories": [],
       "createdAt": "2026-12-18T16:20:00+08:00",
       "updatedAt": "2026-12-19T12:53:23.803Z"
+    },
+    {
+      "title": "群档案",
+      "slug": "Group_BlackNet",
+      "file": "Group_BlackNet.md",
+      "summary": "群档案（GroupBlackNet，grp.blacknet.cc.cd）是面向群组的内容收录与展示站点，主张记录、连接与被看见。",
+      "categories": [
+        "互联网",
+        "软件"
+      ],
+      "createdAt": "2026-12-20T13:47:17.394Z",
+      "updatedAt": "2026-12-20T13:47:17.394Z"
+    },
+    {
+      "title": "群书阁",
+      "slug": "Book_BlackNet",
+      "file": "Book_BlackNet.md",
+      "summary": "群书阁（BookBlackNet，book.blacknet.cc.cd）是长篇小说的写作与阅读空间，支持章节化写作、书架与 AES-GCM 密文存稿。",
+      "categories": [
+        "互联网",
+        "软件"
+      ],
+      "createdAt": "2026-12-20T13:47:17.394Z",
+      "updatedAt": "2026-12-20T13:47:17.394Z"
+    },
+    {
+      "title": "城西大侠个人网站",
+      "slug": "Chengxidaxia",
+      "file": "Chengxidaxia.md",
+      "summary": "城西大侠个人网站（www.chengxidaxia.de5.net）是开发者城西大侠的个人主页与作品入口，汇总橙子小镇服务器、MITH 整合包、模组与小游戏等项目。",
+      "categories": [
+        "互联网",
+        "开发者工具"
+      ],
+      "createdAt": "2026-12-20T13:47:17.394Z",
+      "updatedAt": "2026-12-20T13:47:17.394Z"
     }
   ]
 }
